@@ -1,0 +1,101 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+
+    background:linear-gradient(135deg,#74ebd5,#9face6);
+}
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+
+    width:350px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+.card h1{
+
+    margin-bottom:20px;
+    color:#333;
+}
+
+.search-box{
+
+    display:flex;
+    justify-content:space-between;
+}
+
+.search-box input{
+
+    width:72%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    outline:none;
+}
+
+.search-box button{
+
+    width:25%;
+    border:none;
+    background:#007BFF;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search-box button:hover{
+
+    background:#0056b3;
+}
+
+.weather-box{
+
+    margin-top:25px;
+    display:none;
+}
+
+.weather-box img{
+
+    width:100px;
+}
+
+.weather-box h2{
+
+    margin:10px 0;
+}
+
+.weather-box h3{
+
+    font-size:35px;
+    color:#007BFF;
+}
+
+.weather-box p{
+
+    margin-top:8px;
+    color:#444;
+    font-size:18px;
+}
